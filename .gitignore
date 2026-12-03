@@ -1,0 +1,19 @@
+# Generated coverage files
+backend/coverage
+coverage
+backend/coverage.out
+backend/coverage.html
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
