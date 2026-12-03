@@ -77,7 +77,8 @@ The Vite development server proxies API requests to the backend.
 
 `POST /api/v1/calculate`
 
-Request:
+Request: $ curl -X POST http://localhost:8080/api/v1/calculate   -H "Content-Type: application/json"   -d '{"expression":"2 + 3 * (4-1)"}'
+
 
 ```json
 {
@@ -93,22 +94,22 @@ Successful response:
 }
 ```
 
-Error response:
+Error example:
 
+request  - curl -X POST http://localhost:8080/api/v1/calculate   -H "Content-Type: application/json"   -d '{"expression":"2 + 3 / (4-4)"}'
+response - 
 ```json
-{
-  "error": "invalid_calculation",
-  "message": "undefined, division by zero"
-}
+{"error":"invalid_calculation",
+"message":"undefined, division by zero is not valid"}
 ```
 
 Some common API errors:
 
 | HTTP status | Error code | Description |
-|---|---|---|
-| 400 | `invalid_json`  
-| 400 | `invalid_expression`
-| 422 | `invalid_calculation`
+|---|---|
+| 400 | `invalid_json`  |
+| 400 | `invalid_expression`|
+| 422 | `invalid_calculation`|
 | 500 | `internal_error` 
 
 ## Supported expressions
