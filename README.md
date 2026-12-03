@@ -4,6 +4,9 @@ A small full-stack calculator with a React + TypeScript frontend and a Go REST A
 
 The goal was to build a calculator that handles mathematical expressions correctly, has a simple interface, and is easy to understand, test and maintain.
 
+<img width="1142" height="932" alt="sscalc" src="https://github.com/user-attachments/assets/50b1dae1-a397-4210-a8c1-ea183528b65e" />
+
+
 ## Features
 
 - Addition, subtraction, multiplication and division
