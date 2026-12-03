@@ -1,4 +1,4 @@
-# Clearcut Calculator
+# Calculator
 
 A small full-stack calculator: a React + TypeScript frontend and a Go REST API. It looks and behaves like a phone calculator: tap keys to build an expression such as `2 + 3 × (4 − 1)`, press `=`, and the backend evaluates it using **BODMAS** (brackets, orders, division/multiplication, addition/subtraction).
 
