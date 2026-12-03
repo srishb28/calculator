@@ -127,6 +127,7 @@ Expression rules:
 
 - Standard operator precedence is followed.
 - Exponentiation is right-associative: `2^3^2` is evaluated as `2^(3^2)`.
+  -The frontend does not allow consecutive operator inputs expect for %. Use parentheses to enter negative numbers or negative exponents where needed.
 - Percentage is a postfix operator that divides a value by 100 not a modulo.
 - `20% * 3` evaluates to `0.6`.
 - Square root requires parentheses, for example `sqrt(9+2)`.
