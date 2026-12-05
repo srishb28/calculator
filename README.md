@@ -152,11 +152,11 @@ This keeps operator precedence and parentheses handling in one place and avoids 
 
 I used a small recursive-descent parser rather than `eval` or an external expression-evaluation library.
 
-The parser handles operator precedence, associativity, unary operators and parentheses explicitly. This keeps the supported grammar clear and makes it easier to test.
+The parser handles operator precedence, associativity, operators and parentheses explicitly. This keeps the supported grammar clear and makes it easier to test.
 
 ### 3. No operation registry or factory
 
-I considered using an operation registry, but the calculator needs to handle more than mapping an operator to a function. Operator precedence, associativity, unary operators and parentheses are also part of expression evaluation.
+I considered using an operation registry, but the calculator needs to handle more than mapping an operator to a function. Operator precedence, associativity and parentheses are also part of expression evaluation.
 
 A registry would add another layer without simplifying the parser. Adding a new operator still requires updating the grammar and its tests.
 
